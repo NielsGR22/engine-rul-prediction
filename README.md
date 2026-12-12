@@ -1,8 +1,8 @@
-# ✈️ Predicting Aircraft Engine Failures with Machine Learning
+#  Predicting Aircraft Engine Failures with Machine Learning
 
 **Module:** B-498-01 — Emerging Technologies in Aviation Engineering (TSI, 2025-2026)  
 **Team number:** [TEAM NUMBER]  
-**Team members:** Niels Gruneisen · Simon [LAST NAME] · Mehdi [LAST NAME]
+**Team members:** Niels Gruneisen · Simon David · Mehdi Taoussi
 
 ## Project in short
 
