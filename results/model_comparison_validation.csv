@@ -1,0 +1,4 @@
+Model,RMSE,MAE,NASA score
+Linear regression,21.4,17.42,40260.81
+Random Forest,18.88,13.97,48334.58
+Gradient Boosting,18.87,13.87,57985.2
