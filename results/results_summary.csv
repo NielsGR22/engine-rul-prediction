@@ -1,0 +1,7 @@
+,value
+Test RMSE,21.69
+Test MAE,15.64
+Test NASA score,2070.69
+Top sensors,"s4, s9, s11, s21, s15"
+Alerts caught,17/25
+False alarms,1
