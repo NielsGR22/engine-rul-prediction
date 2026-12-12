@@ -3,7 +3,7 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NielsGR22/engine-rul-prediction/blob/main/notebooks/Engine_RUL_Prediction_FD001.ipynb)
 
 **Module:** B-498-01 — Emerging Technologies in Aviation Engineering (TSI)  
-**Team:** [TEAM NUMBER] — Niels Gruneisen · Simon David · Mehdi Taoussi
+**Team:** Niels Gruneisen · Simon David · Mehdi Taoussi
 
 We predict the **Remaining Useful Life (RUL)** of aircraft engines — how many flight cycles are left before failure — from their sensor data, so maintenance can be planned before a breakdown. Data: NASA **C-MAPSS** (FD001, 100 engines).
 
@@ -33,4 +33,10 @@ Simulated data, one flight condition only, and the alert misses 8 engines close 
 
 **Run it:** open the notebook in Google Colab → *Run all* (data downloads automatically).
 
-**Note:** the code builds on the methods we saw and practised in class during the module.
+## Use of AI
+
+We used **Claude** (Anthropic's AI assistant) as a support tool during the project:
+
+- **Code:** we started from the methods we had seen and practised in class, and used Claude to help us write, run and debug the notebook.
+- **GitHub:** we were not familiar with the platform, so Claude helped us set up and organise this repository.
+- **Understanding:** we mainly used it as a tool to understand the project in depth — why each step is needed, what the results mean and what their limits are.
