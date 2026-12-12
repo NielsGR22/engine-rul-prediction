@@ -32,3 +32,5 @@ Maintenance alert (RUL < 30): **17/25** engines caught, 1 false alarm.
 Simulated data, one flight condition only, and the alert misses 8 engines close to failure — a higher threshold would be safer.
 
 **Run it:** open the notebook in Google Colab → *Run all* (data downloads automatically).
+
+**Note:** the code builds on the methods we saw and practised in class during the module.
