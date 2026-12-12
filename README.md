@@ -1,5 +1,7 @@
 # Predicting Aircraft Engine Failures with Machine Learning
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NielsGR22/engine-rul-prediction/blob/main/notebooks/Engine_RUL_Prediction_FD001.ipynb)
+
 **Module:** B-498-01 — Emerging Technologies in Aviation Engineering (TSI)  
 **Team:** [TEAM NUMBER] — Niels Gruneisen · Simon David · Mehdi Taoussi
 
