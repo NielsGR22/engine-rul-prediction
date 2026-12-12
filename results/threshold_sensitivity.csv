@@ -1,0 +1,4 @@
+Alert if predicted RUL below,Caught,Missed,False alarms
+30,17,8,1
+40,21,4,2
+50,22,3,6
