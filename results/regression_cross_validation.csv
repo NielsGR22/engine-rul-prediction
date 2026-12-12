@@ -1,0 +1,4 @@
+Model,Train R2,CV R2,CV RMSE
+Linear regression,0.735,0.727,21.728
+Random Forest,0.971,0.773,19.866
+Gradient Boosting,0.922,0.775,19.761
