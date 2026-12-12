@@ -33,10 +33,4 @@ Simulated data, one flight condition only, and the alert misses 8 engines close 
 
 **Run it:** open the notebook in Google Colab → *Run all* (data downloads automatically).
 
-## Use of AI
-
-We used **Claude** (Anthropic's AI assistant) as a support tool during the project:
-
-- **Code:** we started from the methods we had seen and practised in class, and used Claude to help us write, run and debug the notebook.
-- **GitHub:** we were not familiar with the platform, so Claude helped us set up and organise this repository.
-- **Understanding:** we mainly used it as a tool to understand the project in depth — why each step is needed, what the results mean and what their limits are.
+**Note:** the code builds on the methods we saw and practised in class during the module.
